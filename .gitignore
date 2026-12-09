@@ -1,0 +1,23 @@
+storage/
+*.db
+*.sqlite
+*.sqlite3
+config/local.yaml
+.env
+url-shortener
+url-shortener.exe
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+.vscode/
+.idea/
+# macOS
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
